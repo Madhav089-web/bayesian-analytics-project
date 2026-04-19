@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+statsmodels
+plotly
+matplotlib
+fpdf2
+scipy
